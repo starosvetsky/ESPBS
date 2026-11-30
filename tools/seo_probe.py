@@ -22,6 +22,9 @@ def probe(url):
         with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'EnergoStor-SEO-Audit/1.0'}),timeout=25) as r:
             data=r.read(2000000);s=data.decode('utf-8','replace');p=Head();p.feed(s)
             return dict(url=url,final_url=r.url,status=r.status,elapsed_seconds=round(time.monotonic()-start,3),bytes=len(data),title=p.title,h1_count=p.h1,canonical=p.canonical,meta=p.meta,x_robots=r.headers.get('X-Robots-Tag'),content_type=r.headers.get('Content-Type'),structured_data_in_raw_html=len(re.findall('application/ld\\+json',s)),note='Raw HTML only; not a browser or field CWV measurement')
+    except urllib.error.HTTPError as e:
+        # A real 404/410 is evidence of correct removal, not a network failure.
+        return dict(url=url,final_url=e.url,status=e.code,elapsed_seconds=round(time.monotonic()-start,3),x_robots=e.headers.get('X-Robots-Tag'),content_type=e.headers.get('Content-Type'))
     except (urllib.error.URLError,TimeoutError) as e:return dict(url=url,error=str(e))
 
 if __name__=='__main__':

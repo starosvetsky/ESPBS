@@ -3,8 +3,8 @@
 Initial setup IN PROGRESS, not a completed comprehensive audit.
 Owner instructions: OWNER_BRIEF.txt (full original request, authoritative).
 Stack: OpenCart, PHP 8.3, MySQL; existing editorial installer and protected restored design.
-News automation 10 retained at 09:00 Asia/Krasnoyarsk.
-Separate daily SEO automation energostor-daily-seo-development created at 11:00.
+News automation 10 retained at 23:00 Asia/Krasnoyarsk.
+Separate daily SEO automation energostor-daily-seo-development created at 23:30.
 First implemented tool: tools/seo_probe.py, bounded read-only HTTP/HTML baseline.
 Output: metrics/2026-11-29-public.json. Raw HTML evidence only; no claim of rendered
 schema coverage, field CWV, traffic, ranks or conversions.
@@ -20,3 +20,5 @@ No production SEO deployment, DB/server/URL/access changes or paid services auth
 Bulk indexing/metadata/category work needs preview, sampled tests and rollback plan.
 Do not confuse existing editorial deployment permission with SEO permission.
 Keep homepage layout and owner's untracked reference images/PDF untouched.
+
+2026-11-30: fixed seo_probe HTTPError classification: 404/410 recorded as HTTP status rather than transport error. New bounded sample in metrics/2026-11-30-public.json. Initial comprehensive audit remains unfinished. Owner requires substantial articles (roughly 4–7k characters where justified) and individual pixel-mosaic images; do not pad content or claim automated news quality work complete.
