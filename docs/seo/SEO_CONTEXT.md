@@ -22,3 +22,5 @@ Do not confuse existing editorial deployment permission with SEO permission.
 Keep homepage layout and owner's untracked reference images/PDF untouched.
 
 2026-11-30: fixed seo_probe HTTPError classification: 404/410 recorded as HTTP status rather than transport error. New bounded sample in metrics/2026-11-30-public.json. Initial comprehensive audit remains unfinished. Owner requires substantial articles (roughly 4–7k characters where justified) and individual pixel-mosaic images; do not pad content or claim automated news quality work complete.
+
+2026-12-01: read-only catalog baseline saved in metrics/2026-12-01-catalog.json. 55359 products; missing main image field 55359, missing attribute rows 46334, blank descriptions 3317. No mpn column: duplicate matching needs schema mapping. See report; do not infer missing external assets from one empty DB field.

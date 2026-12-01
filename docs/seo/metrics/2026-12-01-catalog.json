@@ -1,0 +1,19 @@
+{
+    "checked_utc": "2026-12-01T16:35:07+00:00",
+    "scope": "All product rows; description blanks are stored-field checks, not rendered page quality. No automatic changes.",
+    "unavailable": [
+        "duplicate_brand_mpn_groups: no confirmed mpn column; map schema first"
+    ],
+    "metrics": {
+        "products": 55359,
+        "enabled_products": 55359,
+        "without_image": 55359,
+        "without_manufacturer": 589,
+        "without_category": 1,
+        "without_attributes": 46334,
+        "blank_names": 0,
+        "blank_descriptions": 3317,
+        "blank_meta_titles": 0,
+        "blank_meta_descriptions": 0
+    }
+}
