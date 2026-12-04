@@ -1,0 +1,469 @@
+{
+    "oc_product": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "master_id",
+            "type": "int"
+        },
+        {
+            "column": "model",
+            "type": "varchar"
+        },
+        {
+            "column": "location",
+            "type": "varchar"
+        },
+        {
+            "column": "variant",
+            "type": "text"
+        },
+        {
+            "column": "override",
+            "type": "text"
+        },
+        {
+            "column": "quantity",
+            "type": "int"
+        },
+        {
+            "column": "stock_status_id",
+            "type": "int"
+        },
+        {
+            "column": "image",
+            "type": "varchar"
+        },
+        {
+            "column": "manufacturer_id",
+            "type": "int"
+        },
+        {
+            "column": "shipping",
+            "type": "tinyint"
+        },
+        {
+            "column": "price",
+            "type": "decimal"
+        },
+        {
+            "column": "points",
+            "type": "int"
+        },
+        {
+            "column": "tax_class_id",
+            "type": "int"
+        },
+        {
+            "column": "date_available",
+            "type": "date"
+        },
+        {
+            "column": "weight",
+            "type": "decimal"
+        },
+        {
+            "column": "weight_class_id",
+            "type": "int"
+        },
+        {
+            "column": "length",
+            "type": "decimal"
+        },
+        {
+            "column": "width",
+            "type": "decimal"
+        },
+        {
+            "column": "height",
+            "type": "decimal"
+        },
+        {
+            "column": "length_class_id",
+            "type": "int"
+        },
+        {
+            "column": "subtract",
+            "type": "tinyint"
+        },
+        {
+            "column": "minimum",
+            "type": "int"
+        },
+        {
+            "column": "rating",
+            "type": "int"
+        },
+        {
+            "column": "sort_order",
+            "type": "int"
+        },
+        {
+            "column": "status",
+            "type": "tinyint"
+        },
+        {
+            "column": "date_added",
+            "type": "datetime"
+        },
+        {
+            "column": "date_modified",
+            "type": "datetime"
+        }
+    ],
+    "oc_product_attribute": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "attribute_id",
+            "type": "int"
+        },
+        {
+            "column": "language_id",
+            "type": "int"
+        },
+        {
+            "column": "text",
+            "type": "text"
+        }
+    ],
+    "oc_product_code": [
+        {
+            "column": "product_code_id",
+            "type": "int"
+        },
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "code",
+            "type": "varchar"
+        },
+        {
+            "column": "value",
+            "type": "varchar"
+        }
+    ],
+    "oc_product_description": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "language_id",
+            "type": "int"
+        },
+        {
+            "column": "name",
+            "type": "varchar"
+        },
+        {
+            "column": "description",
+            "type": "mediumtext"
+        },
+        {
+            "column": "tag",
+            "type": "text"
+        },
+        {
+            "column": "meta_title",
+            "type": "varchar"
+        },
+        {
+            "column": "meta_description",
+            "type": "varchar"
+        },
+        {
+            "column": "meta_keyword",
+            "type": "varchar"
+        }
+    ],
+    "oc_product_discount": [
+        {
+            "column": "product_discount_id",
+            "type": "int"
+        },
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "customer_group_id",
+            "type": "int"
+        },
+        {
+            "column": "quantity",
+            "type": "int"
+        },
+        {
+            "column": "priority",
+            "type": "int"
+        },
+        {
+            "column": "price",
+            "type": "decimal"
+        },
+        {
+            "column": "type",
+            "type": "char"
+        },
+        {
+            "column": "special",
+            "type": "tinyint"
+        },
+        {
+            "column": "date_start",
+            "type": "date"
+        },
+        {
+            "column": "date_end",
+            "type": "date"
+        }
+    ],
+    "oc_product_filter": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "filter_id",
+            "type": "int"
+        }
+    ],
+    "oc_product_image": [
+        {
+            "column": "product_image_id",
+            "type": "int"
+        },
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "image",
+            "type": "varchar"
+        },
+        {
+            "column": "sort_order",
+            "type": "int"
+        }
+    ],
+    "oc_product_option": [
+        {
+            "column": "product_option_id",
+            "type": "int"
+        },
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "option_id",
+            "type": "int"
+        },
+        {
+            "column": "value",
+            "type": "text"
+        },
+        {
+            "column": "required",
+            "type": "tinyint"
+        }
+    ],
+    "oc_product_option_value": [
+        {
+            "column": "product_option_value_id",
+            "type": "int"
+        },
+        {
+            "column": "product_option_id",
+            "type": "int"
+        },
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "option_id",
+            "type": "int"
+        },
+        {
+            "column": "option_value_id",
+            "type": "int"
+        },
+        {
+            "column": "quantity",
+            "type": "int"
+        },
+        {
+            "column": "subtract",
+            "type": "tinyint"
+        },
+        {
+            "column": "price",
+            "type": "decimal"
+        },
+        {
+            "column": "price_prefix",
+            "type": "varchar"
+        },
+        {
+            "column": "points",
+            "type": "int"
+        },
+        {
+            "column": "points_prefix",
+            "type": "varchar"
+        },
+        {
+            "column": "weight",
+            "type": "decimal"
+        },
+        {
+            "column": "weight_prefix",
+            "type": "varchar"
+        }
+    ],
+    "oc_product_related": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "related_id",
+            "type": "int"
+        }
+    ],
+    "oc_product_report": [
+        {
+            "column": "product_report_id",
+            "type": "int"
+        },
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "store_id",
+            "type": "int"
+        },
+        {
+            "column": "ip",
+            "type": "varchar"
+        },
+        {
+            "column": "country",
+            "type": "varchar"
+        },
+        {
+            "column": "date_added",
+            "type": "datetime"
+        }
+    ],
+    "oc_product_reward": [
+        {
+            "column": "product_reward_id",
+            "type": "int"
+        },
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "customer_group_id",
+            "type": "int"
+        },
+        {
+            "column": "points",
+            "type": "int"
+        }
+    ],
+    "oc_product_subscription": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "subscription_plan_id",
+            "type": "int"
+        },
+        {
+            "column": "customer_group_id",
+            "type": "int"
+        },
+        {
+            "column": "trial_price",
+            "type": "decimal"
+        },
+        {
+            "column": "price",
+            "type": "decimal"
+        }
+    ],
+    "oc_product_to_category": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "category_id",
+            "type": "int"
+        }
+    ],
+    "oc_product_to_download": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "download_id",
+            "type": "int"
+        }
+    ],
+    "oc_product_to_layout": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "store_id",
+            "type": "int"
+        },
+        {
+            "column": "layout_id",
+            "type": "int"
+        }
+    ],
+    "oc_product_to_store": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "store_id",
+            "type": "int"
+        }
+    ],
+    "oc_product_viewed": [
+        {
+            "column": "product_id",
+            "type": "int"
+        },
+        {
+            "column": "viewed",
+            "type": "int"
+        }
+    ],
+    "_aggregate_image_rows": 0,
+    "_code_types": [
+        {
+            "code": "sku",
+            "n": "51697"
+        }
+    ]
+}
