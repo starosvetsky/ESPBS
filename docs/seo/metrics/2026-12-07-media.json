@@ -1,0 +1,8 @@
+{
+  "scope": "routes.json media entries; not an HTTP image availability test",
+  "entries": 8637,
+  "with_images": 8590,
+  "with_documents": 1761,
+  "image_references": 20151,
+  "document_references": 9050
+}

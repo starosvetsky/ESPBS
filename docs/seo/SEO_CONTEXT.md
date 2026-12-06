@@ -28,3 +28,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-04: schema mapped: oc_product_code has 51697 sku entries, no confirmed MPN; product_image has zero rows. See report and metrics/2026-12-04-catalog-schema.json. Next trace importer before duplicate merges.
 
 2026-12-06: importer traced. Source mpn -> product_code sku (255 chars); model is truncated MPN or fallback id (64 chars), unsuitable as unconditional exact key. Images/documents kept in state.media; standard product.image intentionally empty. Report corrects interpretation, production equivalence still needs sampling.
+
+2026-12-07: live routes media confirmed: 8590 entries with images, 1761 with documents; 20151 image references, 9050 document references. URL health/rights not verified. See metrics and report.
