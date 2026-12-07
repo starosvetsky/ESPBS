@@ -1,0 +1,242 @@
+[
+  {
+    "url": "https://energostor.ru/",
+    "final_url": "https://energostor.ru/",
+    "status": 200,
+    "elapsed_seconds": 1.672,
+    "bytes": 49343,
+    "title": "Энергостор — инженерное оборудование для предприятийТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Комплексное снабжение предприятий и строительных объектов. Электротехническое, промышленное и сетевое оборудование. Подбор по спецификациям."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/catalog",
+    "final_url": "https://energostor.ru/catalog",
+    "status": 200,
+    "elapsed_seconds": 1.579,
+    "bytes": 35501,
+    "title": "Каталог оборудования — ЭнергосторТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/catalog"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Электротехническое, промышленное и сетевое оборудование. Выберите раздел или найдите позицию по артикулу."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/catalog?page=2",
+    "final_url": "https://energostor.ru/catalog?page=2",
+    "status": 200,
+    "elapsed_seconds": 1.579,
+    "bytes": 35501,
+    "title": "Каталог оборудования — ЭнергосторТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/catalog"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Электротехническое, промышленное и сетевое оборудование. Выберите раздел или найдите позицию по артикулу."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/brands",
+    "final_url": "https://energostor.ru/brands",
+    "status": 200,
+    "elapsed_seconds": 2.125,
+    "bytes": 47055,
+    "title": "Бренды оборудования — ЭнергосторТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/brands"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Производители в каталоге Энергостора. Выберите бренд, чтобы посмотреть оборудование и комплектующие."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/vendors",
+    "final_url": "https://energostor.ru/vendors",
+    "status": 200,
+    "elapsed_seconds": 2.078,
+    "bytes": 31878,
+    "title": "Вендоры — ЭнергосторТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/vendors"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Производители оборудования и комплектующих, с которыми работает Энергостор."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/news",
+    "final_url": "https://energostor.ru/news",
+    "status": 200,
+    "elapsed_seconds": 2.11,
+    "bytes": 48144,
+    "title": "Новости и практика — ЭнергосторТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/news"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Новинки электротехники и автоматизации, обновления оборудования и практические материалы для проектирования и закупок. Ссылки на первоисточники в каждом материале."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/news?page=2",
+    "final_url": "https://energostor.ru/news?page=2",
+    "status": 200,
+    "elapsed_seconds": 1.75,
+    "bytes": 36005,
+    "title": "Новости и практика — Энергостор — страница 2Телекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/news?page=2"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Новинки электротехники и автоматизации, обновления оборудования и практические материалы для проектирования и закупок. Ссылки на первоисточники в каждом материале."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/tpost/2026",
+    "final_url": "https://energostor.ru/tpost/2026",
+    "status": 200,
+    "elapsed_seconds": 1.859,
+    "bytes": 35484,
+    "title": "Как подготовить спецификацию для запроса оборудования — ЭнергосторТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/tpost/2026"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Какие сведения помогут сверить комплектацию и избежать неоднозначного подбора по одному названию."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 1,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/robots.txt",
+    "final_url": "https://energostor.ru/robots.txt",
+    "status": 200,
+    "elapsed_seconds": 0.234,
+    "bytes": 117,
+    "title": "",
+    "h1_count": 0,
+    "canonical": [],
+    "meta": {},
+    "x_robots": null,
+    "content_type": "text/plain",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/sitemap.xml",
+    "final_url": "https://energostor.ru/sitemap.xml",
+    "status": 200,
+    "elapsed_seconds": 0.219,
+    "bytes": 318,
+    "title": "",
+    "h1_count": 0,
+    "canonical": [],
+    "meta": {},
+    "x_robots": null,
+    "content_type": "text/xml",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/sitemap-news.xml",
+    "final_url": "https://energostor.ru/sitemap-news.xml",
+    "status": 200,
+    "elapsed_seconds": 0.219,
+    "bytes": 2383,
+    "title": "",
+    "h1_count": 0,
+    "canonical": [],
+    "meta": {},
+    "x_robots": null,
+    "content_type": "text/xml",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/index.php?route=product/search&search=DKC",
+    "final_url": "https://energostor.ru/index.php?route=product/search&search=DKC",
+    "status": 200,
+    "elapsed_seconds": 3.421,
+    "bytes": 56624,
+    "title": "Поиск «DKC» — ЭнергосторТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "noindex,follow"
+    },
+    "x_robots": "noindex, follow",
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/seo-audit-missing-20261208",
+    "final_url": "https://energostor.ru/seo-audit-missing-20261208",
+    "status": 404,
+    "elapsed_seconds": 1.187,
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8"
+  }
+]
