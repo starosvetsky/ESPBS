@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://energostor.ru/catalog/low-voltage",
+    "final_url": "https://energostor.ru/catalog/low-voltage",
+    "status": 200,
+    "elapsed_seconds": 1.531,
+    "bytes": 57686,
+    "title": "Низковольтное оборудование — каталог ЭнергостораТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/catalog/low-voltage"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Низковольтное оборудование. Оборудование и комплектующие в каталоге Энергостора. Подбор по артикулу и спецификации."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  },
+  {
+    "url": "https://energostor.ru/catalog/low-voltage?page=2",
+    "final_url": "https://energostor.ru/catalog/low-voltage?page=2",
+    "status": 200,
+    "elapsed_seconds": 1.141,
+    "bytes": 58664,
+    "title": "Низковольтное оборудование — каталог ЭнергостораТелекоммуникационные шкафы — инженерный чертёж",
+    "h1_count": 1,
+    "canonical": [
+      "https://energostor.ru/catalog/low-voltage?page=2"
+    ],
+    "meta": {
+      "": "IE=edge",
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Низковольтное оборудование. Оборудование и комплектующие в каталоге Энергостора. Подбор по артикулу и спецификации."
+    },
+    "x_robots": null,
+    "content_type": "text/html; charset=utf-8",
+    "structured_data_in_raw_html": 0,
+    "note": "Raw HTML only; not a browser or field CWV measurement"
+  }
+]

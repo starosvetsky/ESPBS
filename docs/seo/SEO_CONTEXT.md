@@ -32,3 +32,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-07: live routes media confirmed: 8590 entries with images, 1761 with documents; 20151 image references, 9050 document references. URL health/rights not verified. See metrics and report.
 
 2026-12-08: prioritized backlog, strategy, 90-day roadmap and daily workflow added. Initial comprehensive audit still incomplete; next SEO-04 URL template matrix. No production changes.
+
+2026-12-08: verified catalog root ignores page=2 and returns identical HTML. Actual low-voltage category pagination has distinct HTML and self-canonical. No canonical change needed for tested URLs.
