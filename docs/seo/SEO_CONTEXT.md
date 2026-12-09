@@ -34,3 +34,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-08: prioritized backlog, strategy, 90-day roadmap and daily workflow added. Initial comprehensive audit still incomplete; next SEO-04 URL template matrix. No production changes.
 
 2026-12-08: verified catalog root ignores page=2 and returns identical HTML. Actual low-voltage category pagination has distinct HTML and self-canonical. No canonical change needed for tested URLs.
+
+2026-12-09: category parameter sample found empty page=99999 returns HTTP 200 and self-canonical. Verify real boundary across categories before preparing local fix. See daily report.
