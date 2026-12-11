@@ -14,15 +14,18 @@ import subprocess
 import sys
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
+
+EDITORIAL_TZ = ZoneInfo('Asia/Krasnoyarsk')
 
 
 def sql(value):
     return "CONVERT(X'" + str(value).encode().hex() + "' USING utf8mb4)"
 
 
-def validate(items):
+def validate(items, *, now=None):
     paths, titles = set(), set()
-    today = datetime.now(timezone.utc).date()
+    today = (now or datetime.now(timezone.utc)).astimezone(EDITORIAL_TZ).date()
     for item in items:
         slug = item['slug']
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
