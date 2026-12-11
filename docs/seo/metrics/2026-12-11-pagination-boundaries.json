@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://energostor.ru/catalog/low-voltage?page=2381",
+    "status": 200,
+    "products": 5,
+    "canonical": [
+      "https://energostor.ru/catalog/low-voltage?page=2381"
+    ],
+    "robots": []
+  },
+  {
+    "url": "https://energostor.ru/catalog/low-voltage?page=2382",
+    "status": 200,
+    "products": 0,
+    "canonical": [
+      "https://energostor.ru/catalog/low-voltage?page=2382"
+    ],
+    "robots": []
+  },
+  {
+    "url": "https://energostor.ru/catalog/switchgear?page=333",
+    "status": 200,
+    "products": 5,
+    "canonical": [
+      "https://energostor.ru/catalog/switchgear?page=333"
+    ],
+    "robots": []
+  },
+  {
+    "url": "https://energostor.ru/catalog/switchgear?page=334",
+    "status": 200,
+    "products": 0,
+    "canonical": [
+      "https://energostor.ru/catalog/switchgear?page=334"
+    ],
+    "robots": []
+  },
+  {
+    "url": "https://energostor.ru/catalog/automation?page=442",
+    "status": 200,
+    "products": 2,
+    "canonical": [
+      "https://energostor.ru/catalog/automation?page=442"
+    ],
+    "robots": []
+  },
+  {
+    "url": "https://energostor.ru/catalog/automation?page=443",
+    "status": 200,
+    "products": 0,
+    "canonical": [
+      "https://energostor.ru/catalog/automation?page=443"
+    ],
+    "robots": []
+  }
+]

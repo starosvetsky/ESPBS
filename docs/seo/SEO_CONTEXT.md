@@ -36,3 +36,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-08: verified catalog root ignores page=2 and returns identical HTML. Actual low-voltage category pagination has distinct HTML and self-canonical. No canonical change needed for tested URLs.
 
 2026-12-09: category parameter sample found empty page=99999 returns HTTP 200 and self-canonical. Verify real boundary across categories before preparing local fix. See daily report.
+
+2026-12-11: verified last and first out-of-range pages on low-voltage, switchgear and automation. All three empty pages respond 200/self-canonical. See daily report for scoped fix criteria.
