@@ -44,3 +44,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-14: checked robots.txt, sitemap index, three child maps, and nine live URLs. The 44,427 URLs include 44,138 products. No exact duplicate URLs across the maps. All nine sampled pages returned 200 and declared self-canonical. Compare the sitemap against a same-day count of indexable products before evaluating coverage. See the daily report.
 
 2026-12-15: reconciled both catalogue sitemaps against live OpenCart routes. All 44,139 product routes without noindex are listed, including one legacy product URL outside /product/. All 11,220 product routes marked noindex are excluded from the maps. Three HTTP spot checks confirmed the directive. See the daily report.
+
+2026-12-16: sampled five product titles from the first catalogue sitemap. Four identify the product only by brand and article number. Prepared manufacturer-backed previews for two titles and documented acceptance and rollback checks. See the daily report.
