@@ -48,3 +48,4 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-16: sampled five product titles from the first catalogue sitemap. Four identify the product only by brand and article number. Prepared manufacturer-backed previews for two titles and documented acceptance and rollback checks. See the daily report.
 
 2026-12-17: sampled structured data in six server-rendered pages. Article JSON-LD parsed on the editorial example. Prepared an Organization JSON-LD preview for the homepage. Rendered-browser check and deployment approval remain pending.
+2026-12-17 evening: prepared five article-to-category link previews and checked all target URLs. Editorial JSON unchanged.
