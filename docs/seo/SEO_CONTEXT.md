@@ -46,3 +46,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-15: reconciled both catalogue sitemaps against live OpenCart routes. All 44,139 product routes without noindex are listed, including one legacy product URL outside /product/. All 11,220 product routes marked noindex are excluded from the maps. Three HTTP spot checks confirmed the directive. See the daily report.
 
 2026-12-16: sampled five product titles from the first catalogue sitemap. Four identify the product only by brand and article number. Prepared manufacturer-backed previews for two titles and documented acceptance and rollback checks. See the daily report.
+
+2026-12-17: sampled structured data in six server-rendered pages. Article JSON-LD parsed on the editorial example. Prepared an Organization JSON-LD preview for the homepage. Rendered-browser check and deployment approval remain pending.
