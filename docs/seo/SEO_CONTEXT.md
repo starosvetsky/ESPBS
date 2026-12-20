@@ -49,3 +49,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 
 2026-12-17: sampled structured data in six server-rendered pages. Article JSON-LD parsed on the editorial example. Prepared an Organization JSON-LD preview for the homepage. Rendered-browser check and deployment approval remain pending.
 2026-12-17 evening: prepared five article-to-category link previews and checked all target URLs. Editorial JSON unchanged.
+
+2026-12-20: no verification meta tags or common analytics markers in the source HTML of four sampled pages. Account setup and browser requests remain unverified. Documented a 28-day baseline export from Search Console and Yandex Webmaster for selecting the first product pages to improve.
