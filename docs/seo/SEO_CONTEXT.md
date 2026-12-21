@@ -52,3 +52,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 
 2026-12-20: no verification meta tags or common analytics markers in the source HTML of four sampled pages. Account setup and browser requests remain unverified. Documented a 28-day baseline export from Search Console and Yandex Webmaster for selecting the first product pages to improve.
 2026-12-21: checked six legacy URLs and consolidated audit evidence in SEO_AUDIT.md. Search-console data and field performance remain pending.
+
+2026-12-21 evening: checked image dimensions and native lazy loading across four live templates. The process map is the sole sampled image without intrinsic size attributes and already has a CSS-sized container. Browser and field performance measurements remain pending.
