@@ -56,3 +56,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-21 evening: checked image dimensions and native lazy loading across four live templates. The process map is the sole sampled image without intrinsic size attributes and already has a CSS-sized container. Browser and field performance measurements remain pending.
 
 2026-12-22: confirmed gzip for home and catalog, and HTTP 304 revalidation for two static images. Recorded a scoped browser check and rollback criteria for any static caching policy. No production changes.
+
+2026-12-24: checked Eltex and D-Link brand URLs, identified a shared second H1 in raw HTML, and prepared sourced Eltex landing copy. Rendered product list and shared heading still need a browser check.
