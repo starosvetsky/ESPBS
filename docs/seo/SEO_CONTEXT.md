@@ -58,3 +58,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-22: confirmed gzip for home and catalog, and HTTP 304 revalidation for two static images. Recorded a scoped browser check and rollback criteria for any static caching policy. No production changes.
 
 2026-12-24: checked Eltex and D-Link brand URLs, identified a shared second H1 in raw HTML, and prepared sourced Eltex landing copy. Rendered product list and shared heading still need a browser check.
+
+2026-12-26: corrected the heading finding. The extra title is from the embedded SVG. Verified product links in both brand pages and fixed listing parameters leaking into generated product URLs locally. PHP checks passed for product, brand, and category links. Deployment pending.

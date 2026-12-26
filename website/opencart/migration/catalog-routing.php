@@ -100,6 +100,9 @@ final class EnergostorLinks {
             return $link;
         }
         $params = array_intersect_key($query, array_flip(['page','sort','order','limit','filter']));
+        if ($route === 'product/product') {
+            $params = [];
+        }
         return HTTP_SERVER . energostorRelative($path) . ($params ? '?' . http_build_query($params) : '');
     }
 }
