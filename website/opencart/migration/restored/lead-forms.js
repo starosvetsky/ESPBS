@@ -9,6 +9,9 @@
       sessionStorage.removeItem(receiptKey);
       var details = JSON.parse(saved);
       if (details && Date.now() - details.time < 300000 && details.time <= Date.now()) {
+        details.date = new Intl.DateTimeFormat('ru-RU', {
+          dateStyle: 'long', timeStyle: 'short'
+        }).format(new Date(details.time));
         receipt.querySelectorAll('[data-receipt-field]').forEach(function (field) {
           var value = details[field.dataset.receiptField];
           if (typeof value !== 'string' || !value) return;
@@ -52,7 +55,7 @@
       }
       try {
         var confirmation = {time: Date.now()};
-        ['name', 'company', 'phone', 'email', 'message'].forEach(function (name) {
+        ['subject', 'name', 'company', 'phone', 'email', 'message'].forEach(function (name) {
           var value = payload.get(name);
           if (typeof value === 'string') confirmation[name] = value.trim();
         });

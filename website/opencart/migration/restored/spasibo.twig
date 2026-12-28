@@ -8,9 +8,20 @@
     </header>
 
     <section class="lead-confirmation__receipt" data-lead-receipt hidden aria-labelledby="receipt-title">
-      <h2 id="receipt-title">Детали заявки</h2>
-      <dl>
-        <div hidden><dt>Что нужно подобрать</dt><dd data-receipt-field="message"></dd></div>
+      <div class="lead-confirmation__receipt-head">
+        <h2 id="receipt-title">Детали запроса на заказ</h2>
+        <span>Энергостор</span>
+      </div>
+      <dl class="lead-confirmation__meta">
+        <div><dt>Статус</dt><dd>Заявка принята</dd></div>
+        <div hidden><dt>Отправлено</dt><dd data-receipt-field="date"></dd></div>
+        <div hidden><dt>Тип обращения</dt><dd data-receipt-field="subject"></dd></div>
+      </dl>
+      <div class="lead-confirmation__receipt-section">
+        <h3>Состав и описание</h3>
+        <p class="lead-confirmation__order-copy" data-receipt-field="message">Описание в заявке не указано.</p>
+      </div>
+      <dl class="lead-confirmation__contacts">
         <div hidden><dt>Имя</dt><dd data-receipt-field="name"></dd></div>
         <div hidden><dt>Компания</dt><dd data-receipt-field="company"></dd></div>
         <div hidden><dt>Телефон</dt><dd data-receipt-field="phone"></dd></div>

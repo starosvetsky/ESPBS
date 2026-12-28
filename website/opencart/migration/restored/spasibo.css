@@ -52,9 +52,60 @@
 .lead-confirmation [hidden] { display: none; }
 
 .lead-confirmation__receipt {
+  position: relative;
   padding: clamp(18px, 4vw, 32px);
   border: 1px solid #dce3eb;
   background: #fff;
+}
+
+.lead-confirmation__receipt::after {
+  position: absolute;
+  inset: auto 0 -7px;
+  height: 7px;
+  background: linear-gradient(135deg, #fff 50%, transparent 0) 0 0 / 14px 7px repeat-x,
+    linear-gradient(225deg, #fff 50%, transparent 0) 0 0 / 14px 7px repeat-x;
+  content: '';
+}
+
+.lead-confirmation__receipt-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .5rem 1rem;
+}
+
+.lead-confirmation__receipt-head span { color: var(--receipt-blue); }
+
+.lead-confirmation__receipt .lead-confirmation__meta {
+  margin: 1rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.lead-confirmation__receipt .lead-confirmation__meta > div {
+  padding: .3rem 0;
+  border-top: 0;
+}
+
+.lead-confirmation__receipt-section {
+  padding: 1rem 0;
+  border-block: 1px dashed #b9c7d4;
+}
+
+.lead-confirmation__receipt-section h3 {
+  margin: 0 0 .55rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.lead-confirmation__order-copy {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.lead-confirmation__receipt .lead-confirmation__contacts > div:first-of-type {
+  border-top: 0;
 }
 
 .lead-confirmation__receipt h2 {
