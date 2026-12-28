@@ -1,6 +1,26 @@
 /* Loaded only once SMTP has been configured and tested. */
 (function () {
   'use strict';
+  var receiptKey = 'energostor-lead-receipt';
+  var receipt = document.querySelector('[data-lead-receipt]');
+  if (receipt) {
+    try {
+      var saved = sessionStorage.getItem(receiptKey);
+      sessionStorage.removeItem(receiptKey);
+      var details = JSON.parse(saved);
+      if (details && Date.now() - details.time < 300000 && details.time <= Date.now()) {
+        receipt.querySelectorAll('[data-receipt-field]').forEach(function (field) {
+          var value = details[field.dataset.receiptField];
+          if (typeof value !== 'string' || !value) return;
+          field.textContent = value;
+          field.parentElement.hidden = false;
+        });
+        receipt.hidden = false;
+      }
+    } catch (_) {
+      // The confirmation page also works with storage disabled.
+    }
+  }
   document.addEventListener('submit', async function (event) {
     var form = event.target;
     if (!form.matches('#lead-form, .consultation-form')) return;
@@ -21,13 +41,24 @@
     var abort = new AbortController();
     var timer = setTimeout(function () { abort.abort(); }, 25000);
     try {
+      var payload = new FormData(form);
       var response = await fetch(form.action, {
-        method: 'POST', body: new FormData(form), signal: abort.signal,
+        method: 'POST', body: payload, signal: abort.signal,
         headers: { 'Accept': 'application/json' }
       });
       var result = await response.json();
       if (response.status !== 200 || result?.ok !== true) {
         throw new Error(result?.message || 'Не удалось отправить заявку.');
+      }
+      try {
+        var confirmation = {time: Date.now()};
+        ['name', 'company', 'phone', 'email', 'message'].forEach(function (name) {
+          var value = payload.get(name);
+          if (typeof value === 'string') confirmation[name] = value.trim();
+        });
+        sessionStorage.setItem(receiptKey, JSON.stringify(confirmation));
+      } catch (_) {
+        // A successful submission can still redirect without its local summary.
       }
       window.location.assign('/spasibo');
     } catch (error) {

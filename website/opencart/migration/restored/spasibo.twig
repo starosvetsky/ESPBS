@@ -1,22 +1,27 @@
 {{ header }}
-<main id="content" class="lead-confirmation" aria-labelledby="confirmation-title">
-  <section class="lead-confirmation__hero">
-    <div class="lead-confirmation__copy">
-      <p class="lead-confirmation__status"><span aria-hidden="true">✓</span> Заявка получена</p>
-      <h1 id="confirmation-title">Спасибо за обращение!</h1>
-      <p class="lead-confirmation__message">Мы получили вашу заявку. Наш специалист свяжется с вами в рабочее время, чтобы уточнить детали.</p>
-      <nav class="lead-confirmation__actions" aria-label="Куда перейти дальше">
-        <a class="lead-confirmation__primary" href="/catalog">В каталог <span aria-hidden="true">↗</span></a>
-        <a href="/">На главную</a>
-      </nav>
-    </div>
-    <div class="lead-confirmation__graphic" aria-hidden="true">
-      <div class="lead-confirmation__frame"><span></span></div>
-    </div>
-  </section>
-  <div class="lead-confirmation__contact">
-    <p>Нужно дополнить заявку?</p>
-    <a href="tel:+78122009340">8 (812) 200-93-40</a>
+<main id="content" class="lead-confirmation">
+  <div class="lead-confirmation__inner">
+    <header class="lead-confirmation__intro">
+      <span class="lead-confirmation__check" aria-hidden="true"></span>
+      <h1>Спасибо за обращение!</h1>
+      <p>Наш специалист свяжется с вами в рабочее время, чтобы уточнить детали.</p>
+    </header>
+
+    <section class="lead-confirmation__receipt" data-lead-receipt hidden aria-labelledby="receipt-title">
+      <h2 id="receipt-title">Детали заявки</h2>
+      <dl>
+        <div hidden><dt>Что нужно подобрать</dt><dd data-receipt-field="message"></dd></div>
+        <div hidden><dt>Имя</dt><dd data-receipt-field="name"></dd></div>
+        <div hidden><dt>Компания</dt><dd data-receipt-field="company"></dd></div>
+        <div hidden><dt>Телефон</dt><dd data-receipt-field="phone"></dd></div>
+        <div hidden><dt>Электронная почта</dt><dd data-receipt-field="email"></dd></div>
+      </dl>
+    </section>
+
+    <nav class="lead-confirmation__actions" aria-label="Куда перейти дальше">
+      <a class="lead-confirmation__primary" href="/catalog">В каталог <span aria-hidden="true">↗</span></a>
+      <a href="/">На главную</a>
+    </nav>
   </div>
 </main>
 {{ footer }}
