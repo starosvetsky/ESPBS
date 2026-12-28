@@ -60,3 +60,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-24: checked Eltex and D-Link brand URLs, identified a shared second H1 in raw HTML, and prepared sourced Eltex landing copy. Rendered product list and shared heading still need a browser check.
 
 2026-12-26: corrected the heading finding. The extra title is from the embedded SVG. Verified product links in both brand pages and fixed listing parameters leaking into generated product URLs locally. PHP checks passed for product, brand, and category links. Deployment pending.
+
+2026-12-28: verified canonical and noindex on five Eltex URL variants. Brand page 2 declares its own canonical, the sorted view is noindex, and the product with page=2 points to the clean product URL. Recorded the staging acceptance checks for the prepared link fix.
