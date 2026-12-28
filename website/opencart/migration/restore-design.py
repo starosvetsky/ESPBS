@@ -31,6 +31,7 @@ def main():
     files[source.parent/'lead.php']=public/'catalog/controller/information/lead.php'
     files[source/'spasibo.php']=public/'catalog/controller/information/spasibo.php'
     files[source/'spasibo.twig']=public/'catalog/view/template/information/spasibo.twig'
+    files[source/'spasibo.css']=public/'energostor-theme/assets/css/spasibo.css'
     files[source/'assets/favicon.ico']=public/'favicon.ico'
     files[source.parent/'ui/information.twig']=public/'catalog/view/template/information/information.twig'
     for asset in (source/'assets').iterdir():
