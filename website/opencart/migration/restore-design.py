@@ -27,6 +27,10 @@ def main():
     files[source/'blueprint.js']=public/'energostor-theme/assets/js/blueprint.js'
     files[source/'blueprint.twig']=public/'catalog/view/template/common/blueprint.twig'
     files[source/'partners.twig']=public/'catalog/view/template/information/partners.twig'
+    files[source/'lead-forms.js']=public/'energostor-theme/assets/js/lead-forms.js'
+    files[source.parent/'lead.php']=public/'catalog/controller/information/lead.php'
+    files[source/'spasibo.php']=public/'catalog/controller/information/spasibo.php'
+    files[source/'spasibo.twig']=public/'catalog/view/template/information/spasibo.twig'
     files[source/'assets/favicon.ico']=public/'favicon.ico'
     files[source.parent/'ui/information.twig']=public/'catalog/view/template/information/information.twig'
     for asset in (source/'assets').iterdir():

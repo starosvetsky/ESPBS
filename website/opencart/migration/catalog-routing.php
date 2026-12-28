@@ -67,11 +67,19 @@ function energostorRequest(): void {
         }
         return;
     }
+    if ($get && $path === '/spasibo') {
+        $_GET['route'] = 'information/spasibo';
+        return;
+    }
     if ($path !== '/' && $path !== '/index.php') {
         $_GET['route'] = 'error/not_found';
         return;
     }
     $route = $_GET['route'] ?? 'common/home';
+    if ($path === '/index.php' && $_SERVER['REQUEST_METHOD'] === 'POST' && $route === 'information/lead') {
+        unset($_GET['store_id'], $_GET['language'], $_GET['currency'], $_GET['_route_']);
+        return;
+    }
     if (!is_string($route) || !$get) {
         $_GET['route'] = 'error/not_found';
         return;

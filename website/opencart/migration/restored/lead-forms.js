@@ -21,14 +21,15 @@
     var abort = new AbortController();
     var timer = setTimeout(function () { abort.abort(); }, 25000);
     try {
-      var response = await fetch('index.php?route=information/lead', {
+      var response = await fetch(form.action, {
         method: 'POST', body: new FormData(form), signal: abort.signal,
         headers: { 'Accept': 'application/json' }
       });
       var result = await response.json();
-      if (!response.ok || result.ok !== true) throw new Error(result.message || 'Не удалось отправить заявку.');
-      form.reset();
-      status.textContent = 'Заявка отправлена. Свяжемся с вами в рабочее время.';
+      if (response.status !== 200 || result?.ok !== true) {
+        throw new Error(result?.message || 'Не удалось отправить заявку.');
+      }
+      window.location.assign('/spasibo');
     } catch (error) {
       status.textContent = error.name === 'AbortError' ? 'Ответ сервера не получен. Уточните получение заявки по телефону 8 (812) 200-93-40.' : (error.message + ' Можно написать на info@energostor.ru.');
     } finally {
