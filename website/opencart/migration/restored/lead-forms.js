@@ -19,6 +19,9 @@
           field.parentElement.hidden = false;
         });
         receipt.hidden = false;
+        receipt.querySelector('[data-receipt-print]')?.addEventListener('click', function () {
+          window.print();
+        });
       }
     } catch (_) {
       // The confirmation page also works with storage disabled.

@@ -162,3 +162,45 @@
 @media (max-width: 480px) {
   .lead-confirmation__receipt dl > div { grid-template-columns: 1fr; }
 }
+
+.lead-confirmation__export {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: .75rem;
+  border-top: 1px dashed #b9c7d4;
+}
+
+.lead-confirmation__export button {
+  min-height: 44px;
+  padding: .55rem .85rem;
+  border: 1px solid var(--receipt-blue);
+  background: white;
+  color: var(--receipt-blue);
+}
+
+.lead-confirmation__export button:hover { background: #eef5fb; }
+
+@media print {
+  @page { margin: 18mm; }
+
+  body:has(.lead-confirmation__receipt:not([hidden])) > :not(#container),
+  body:has(.lead-confirmation__receipt:not([hidden])) #container > :not(.lead-confirmation):not(:has(.lead-confirmation)),
+  body:has(.lead-confirmation__receipt:not([hidden])) #container > :has(> .lead-confirmation) > :not(.lead-confirmation),
+  .lead-confirmation:has(.lead-confirmation__receipt:not([hidden])) .lead-confirmation__intro,
+  .lead-confirmation:has(.lead-confirmation__receipt:not([hidden])) .lead-confirmation__actions,
+  .lead-confirmation__export {
+    display: none !important;
+  }
+
+  .lead-confirmation {
+    padding: 0;
+    background: white;
+  }
+
+  .lead-confirmation__inner { max-width: none; }
+  .lead-confirmation__receipt { padding: 0; border: 0; }
+  .lead-confirmation__receipt::after { display: none; }
+  .lead-confirmation__receipt h2,
+  .lead-confirmation__receipt h3 { break-after: avoid; }
+  .lead-confirmation__receipt dl > div { break-inside: avoid; }
+}
