@@ -4,15 +4,25 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 class Head(HTMLParser):
-    def __init__(self): super().__init__(); self.meta={};self.canonical=[];self.h1=0;self.title='';self.intitle=False
+    def __init__(self):
+        super().__init__()
+        self.meta = {}
+        self.canonical = []
+        self.h1 = 0
+        self.title = ''
+        self.intitle = False
+        self.inhead = False
+
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag == 'head': self.inhead = True
         if tag=='meta': self.meta[a.get('name',a.get('property',''))]=a.get('content','')
         if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a.get('href'))
         if tag=='h1':self.h1+=1
-        if tag=='title':self.intitle=True
+        if tag == 'title' and self.inhead: self.intitle = True
     def handle_endtag(self,tag):
         if tag=='title':self.intitle=False
+        if tag == 'head': self.inhead = False
     def handle_data(self,data):
         if self.intitle:self.title+=data
 

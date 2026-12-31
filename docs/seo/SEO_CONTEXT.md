@@ -64,3 +64,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-28: verified canonical and noindex on five Eltex URL variants. Brand page 2 declares its own canonical, the sorted view is noindex, and the product with page=2 points to the clean product URL. Recorded the staging acceptance checks for the prepared link fix.
 
 2026-12-30: confirmed noindex on the live enquiry confirmation page, 404 on two alternate routes, and sitemap exclusion. No form submission sent.
+
+2026-12-31: restricted seo_probe title extraction to the HTML head. Verified against a fixture with an embedded SVG title and the live Eltex and D-Link pages.
