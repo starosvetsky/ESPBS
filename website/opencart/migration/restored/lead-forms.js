@@ -66,6 +66,21 @@
       } catch (_) {
         // A successful submission can still redirect without its local summary.
       }
+      if (typeof window.ym === 'function') {
+        // Give the hit time to leave the page without holding up confirmation.
+        await new Promise(function (resolve) {
+          var fallback = setTimeout(resolve, 600);
+          try {
+            window.ym(106953110, 'reachGoal', 'lead_success', {}, function () {
+              clearTimeout(fallback);
+              resolve();
+            });
+          } catch (_) {
+            clearTimeout(fallback);
+            resolve();
+          }
+        });
+      }
       window.location.assign('/spasibo');
     } catch (error) {
       status.textContent = error.name === 'AbortError' ? 'Ответ сервера не получен. Уточните получение заявки по телефону 8 (812) 200-93-40.' : (error.message + ' Можно написать на info@energostor.ru.');
