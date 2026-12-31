@@ -1,0 +1,38 @@
+{% set featured = [
+  {name: 'Выключатель нагрузки EKF Stingray', model: 'ВНА(л)-10/630-20-IIIз', article: 'vnal-10-630-20-IIIz', url: '/product/vnal-10-630-20-iiiz-00eda4ab88d0eff0', image: 'https://ekfgroup.com/unsafe/fit-in/600x600/center/filters:format(webp)/products/8BB544A83002DDB73E5A205418D7E2A1.jpg', detail: '10 кВ · 630 А'},
+  {name: 'Настенный шкаф EKF TERACOM PRO', model: 'TERACOM PRO 9U', article: 'TRP-WLL-0964-40G', url: '/product/trp-wll-0964-40g-28a3a271dda27155', image: 'https://ekfgroup.com/unsafe/fit-in/600x600/center/filters:format(webp)/products/29178C2351F05824C0E46F154FF1A5D8.jpg', detail: '9U · 600 × 450 мм'},
+  {name: 'Преобразователь интерфейсов EKF TSX', model: 'MC-485-TCP', article: 'TSX-MC-485-TCP', url: '/product/tsx-mc-485-tcp-06ee92940d079c70', image: 'https://ekfgroup.com/unsafe/fit-in/600x600/center/filters:format(webp)/products/443818BD52D0FBF332A5E02B739E54AE.jpg', detail: 'RS-485 → Ethernet'},
+  {name: 'Коммутатор D-Link DGS-1210-08P', model: 'DGS-1210-08P', article: 'DGS-1210-08P', url: '/product/dgs-1210-08p-02b4d4525d2c9745', image: 'https://dlink.ru/up/prod/600/DGS-1210-08P_G.jpg', detail: 'Гигабитный Ethernet · PoE'}
+] %}
+<section class="procurement-block" aria-labelledby="featured-products">
+  <div class="procurement-heading">
+    <h2 id="featured-products">Оборудование из каталога</h2>
+    <a href="/catalog">Весь каталог ↗</a>
+  </div>
+  <div class="procurement-products">
+    {% for product in featured %}
+      <article class="procurement-product">
+        <a class="procurement-product__link" href="{{ product.url }}">
+          <img src="{{ product.image }}" alt="" width="360" height="200" loading="lazy" decoding="async">
+          <h3>{{ product.name }}</h3>
+        </a>
+        <p>{{ product.detail }}</p>
+        <p class="procurement-product__article">Арт. {{ product.article }}</p>
+        <button type="button" data-modal-open="kp" data-lead-product="{{ (product.name ~ ' · модель ' ~ product.model ~ ' · артикул ' ~ product.article)|e('html_attr') }}">Запросить КП <span aria-hidden="true">↗</span></button>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="procurement-block procurement-services" aria-labelledby="procurement-services-title">
+  <div class="procurement-heading"><h2 id="procurement-services-title">Услуги для закупки под проект</h2></div>
+  <div class="procurement-services__links">
+    <a href="/postavka-po-specifikacii">
+      <h3>Поставка по спецификации <span aria-hidden="true">↗</span></h3>
+      <p>Передайте ведомость или список артикулов, чтобы уточнить состав поставки и сроки.</p>
+    </a>
+    <a href="/partneram">
+      <h3>Комплектация объекта <span aria-hidden="true">↗</span></h3>
+      <p>Обсудите поставки по этапам проекта и требования к комплектующим.</p>
+    </a>
+  </div>
+</section>

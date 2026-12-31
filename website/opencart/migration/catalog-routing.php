@@ -17,6 +17,9 @@ function energostorTarget(string $route, array $query): ?string {
     if ($route === 'common/home') {
         return '/';
     }
+    if ($route === 'information/procurement') {
+        return '/postavka-po-specifikacii';
+    }
     static $index;
     if ($index === null) {
         $index = [];
@@ -69,6 +72,10 @@ function energostorRequest(): void {
     }
     if ($get && $path === '/spasibo') {
         $_GET['route'] = 'information/spasibo';
+        return;
+    }
+    if ($get && $path === '/postavka-po-specifikacii') {
+        $_GET['route'] = 'information/procurement';
         return;
     }
     if ($path !== '/' && $path !== '/index.php') {

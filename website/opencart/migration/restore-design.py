@@ -32,6 +32,10 @@ def main():
     files[source/'spasibo.php']=public/'catalog/controller/information/spasibo.php'
     files[source/'spasibo.twig']=public/'catalog/view/template/information/spasibo.twig'
     files[source/'spasibo.css']=public/'energostor-theme/assets/css/spasibo.css'
+    files[source/'home-procurement.twig']=public/'catalog/view/template/common/home-procurement.twig'
+    files[source/'procurement.twig']=public/'catalog/view/template/information/procurement.twig'
+    files[source/'procurement.php']=public/'catalog/controller/information/procurement.php'
+    files[source/'procurement.css']=public/'energostor-theme/assets/css/procurement.css'
     files[source/'assets/favicon.ico']=public/'favicon.ico'
     files[source.parent/'ui/information.twig']=public/'catalog/view/template/information/information.twig'
     for asset in (source/'assets').iterdir():

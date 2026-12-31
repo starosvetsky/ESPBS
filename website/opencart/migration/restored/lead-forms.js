@@ -27,6 +27,19 @@
       // The confirmation page also works with storage disabled.
     }
   }
+  document.addEventListener('click', function (event) {
+    var opener = event.target.closest('[data-modal-open]');
+    var message = document.querySelector('#lead-form textarea[name="message"]');
+    if (!opener || !message) return;
+    var previous = message.dataset.productPrefill || '';
+    if (previous && message.value.startsWith(previous)) {
+      message.value = message.value.slice(previous.length);
+    }
+    var product = opener.dataset.leadProduct;
+    var prefix = product ? 'Запрос КП: ' + product + '\n\n' : '';
+    message.value = prefix + message.value;
+    message.dataset.productPrefill = prefix;
+  }, true);
   document.addEventListener('submit', async function (event) {
     var form = event.target;
     if (!form.matches('#lead-form, .consultation-form')) return;

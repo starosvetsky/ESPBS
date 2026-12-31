@@ -1,0 +1,24 @@
+.procurement-block { padding: clamp(32px, 5vw, 80px) max(4vw, 16px); }
+.procurement-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 24px; }
+.procurement-heading h2 { margin: 0; font-size: clamp(24px, 3vw, 42px); font-weight: 500; }
+.procurement-heading a, .procurement-page a { color: #0b54a0; }
+.procurement-products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; border: 1px solid #d9e1e8; background: #d9e1e8; }
+.procurement-product { display: flex; flex-direction: column; min-width: 0; padding: clamp(12px, 2vw, 30px); background: #fff; }
+.procurement-product__link { color: #142939; }
+.procurement-product img { display: block; width: 100%; height: clamp(112px, 15vw, 220px); object-fit: contain; margin-bottom: 18px; }
+.procurement-product h3, .procurement-services__links h3 { font-size: clamp(16px, 1.45vw, 24px); font-weight: 500; overflow-wrap: anywhere; }
+.procurement-product p, .procurement-services__links p { margin: 0 0 8px; color: #465c6b; overflow-wrap: anywhere; }
+.procurement-product__article { font-size: .875rem; }
+.procurement-product button, .procurement-page__intro button { min-height: 44px; padding: 10px 14px; border: 1px solid #0b54a0; background: #fff; color: #0b54a0; }
+.procurement-product button { align-self: start; margin-top: auto; }
+.procurement-product button:hover, .procurement-page__intro button { color: #fff; background: #0b54a0; }
+.procurement-services, .procurement-page__intro { background: #eef3f7; }
+.procurement-services__links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1px; background: #d9e1e8; }
+.procurement-services__links > * { display: block; padding: clamp(18px, 3vw, 40px); background: #fff; color: #142939; }
+.procurement-services__links a:hover h3 { color: #0b54a0; }
+.procurement-page__intro h1 { max-width: 19ch; margin: 24px 0 14px; font-size: clamp(30px, 5vw, 72px); font-weight: 500; }
+.procurement-page__intro p { max-width: 62ch; margin-bottom: 24px; }
+.procurement-page__email { margin: 24px 0 0; }
+@media (max-width: 800px) {
+  .procurement-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
