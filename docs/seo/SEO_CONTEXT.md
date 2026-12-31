@@ -66,3 +66,5 @@ Keep homepage layout and owner's untracked reference images/PDF untouched.
 2026-12-30: confirmed noindex on the live enquiry confirmation page, 404 on two alternate routes, and sitemap exclusion. No form submission sent.
 
 2026-12-31: restricted seo_probe title extraction to the HTML head. Verified against a fixture with an embedded SVG title and the live Eltex and D-Link pages.
+
+2026-12-31 evening: verified 20 quote pilot product URLs and the procurement landing. All return 200 and self-canonical without noindex. The landing is linked from home but missing from the three child sitemaps. See the daily report for the scoped sitemap change.
