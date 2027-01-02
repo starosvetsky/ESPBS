@@ -106,6 +106,7 @@ def main():
         route('/brands','product/manufacturer')
         route('/vendors','information/catalog.vendors')
         route('/sitemap','information/sitemap',index=False)
+        route('/postavka-po-specifikacii','information/procurement')
         category_ids = {}
         category_paths = {}
         for cid, row in enumerate(source.execute('SELECT slug,title,position,products,NULL parent FROM parents UNION ALL SELECT slug,title,position,products,parent FROM children ORDER BY parent,position,slug'),10000):
